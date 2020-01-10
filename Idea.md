@@ -13,6 +13,4 @@ In the first stage of expansion the chair should be able to adjust:
 * the height of the backrest
 * the height of the armrests 
   
-![adjustable_elements](https://raw.githubusercontent.com/IoT-Lab-Minden/smart-seat/master/doc/images/idea/idea_adjustable_elements.jpg)
-
- 
+![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_adjustable_elements.jpg) 
