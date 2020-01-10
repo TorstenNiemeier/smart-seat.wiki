@@ -3,7 +3,7 @@
 The task in the course 'Embedded Software' at FH Bielefeld in the winter semester 2019/2020 was to develop an embedded system in the context of 'Smart Office'.  
 The given platform was the ESP32 development system [M5Stack](https://m5stack.com/).  
 
-This gave rise to the idea of engineering an 'intelligent' office chair.  
+These preconditions gave rise to the idea of engineering an 'intelligent' office chair.  
 This chair should have the ability to recognize its user's preferred settings and adjust its moving parts accordingly.  
 In the first stage of expansion the chair should be able to adjust:
 * the height of the seat
