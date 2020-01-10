@@ -7,3 +7,4 @@ The project team consisted of:
  Torsten Niemeier    
  E-mail: tniemeier1@fh-bielefeld.de  
 
+Do not hesitate to send me an email if you have any questions about the project
