@@ -1,8 +1,9 @@
-Welcome to the SmartSeat Wiki!
+Welcome to the SmartSeat Wiki!  
 
-In this Wiki you will find all information about the project 'SmartSeat'.
-The project was developed as part of the course 'Embedded Software' at the FH Bielefeld in the winter semester 2019/2020.
+In this Wiki you will find all information about the project 'SmartSeat'.  
+The project was developed as part of the course 'Embedded Software' at the FH Bielefeld in the winter semester 2019/2020.  
 
-The project team consisted of:
- Torsten Niemeier
- Mail: tniemeier1@fh-bielefeld.de
+The project team consisted of:  
+ Torsten Niemeier    
+ E-mail: tniemeier1@fh-bielefeld.de  
+
