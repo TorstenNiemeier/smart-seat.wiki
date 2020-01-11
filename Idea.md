@@ -31,4 +31,4 @@ extended position:
 retracted position:  
 ![armrest_03](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_armrest_03.jpg)  
 
-You can find the pdf version of the PowerPoint slides that were used to present the idea here
+You can find the pdf version of the PowerPoint slides that were used to present the idea [here](https://raw.githack.com/IoT-Lab-Minden/smart-seat/master/docs/presentation/idea/SmartSeat.pdf).
