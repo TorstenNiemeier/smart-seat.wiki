@@ -17,6 +17,7 @@ No. | Quantity | Name | Description | Distributor | Pricing | Image
 
 As the project progressed, the hardware requirements changed several times.
 * the development platform was provided, it was an M5GO
+* the M5GO does not provide any GPIO outputs, an alternative bottom does not provide enough GPIO outputs, so an M5Stack bus module was ultimately used
 * the delivery time for the motor modules was 2 months, so it was decided to use L298n motor drivers instead
 * the angle units were too large to fit the prototype and were therefore replaced by normal potentiometers
 * without the angular units, the hubs were no longer necessary
