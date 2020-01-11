@@ -3,7 +3,7 @@
 #### M5Stack:  
 M-Bus:
 <p align="center">
-  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/M5Stack-M-Bus.jpg">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/M5Stack-M-Bus.jpg">
 </p>
 
 #### Gear Motors:
