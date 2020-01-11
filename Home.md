@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="460" height="300" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png">
+</p>
 <center>
 ![logo](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png)
 </center>  
