@@ -13,4 +13,15 @@ In the first stage of expansion the chair should be able to adjust:
 * the height of the backrest
 * the height of the armrests 
   
-![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_adjustable_elements.jpg) 
+![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_adjustable_elements.jpg)  
+
+The user of the chair should be recognized by a RFID sensor.  
+The user's personal [PICC](https://en.wikipedia.org/wiki/Proximity_card) (Proximity Integrated Circuit Card) should also contain the user's preferred seat adjustment data.  
+The armrest of the chair was chosen as the location for the RFID sensor.  
+The device for manually operating the seat should be the M5Stack itself with its integrated display and operating switches.  
+Because the device must not interfere with daily use, it had to be arranged in a retractable position.  
+The first sketches on this problem looked like this:
+
+![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/master/docs/images/idea/idea_armrest_01.jpg)  
+![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/master/docs/images/idea/idea_armrest_02.jpg)  
+![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/master/docs/images/idea/idea_armrest_03.jpg)  
