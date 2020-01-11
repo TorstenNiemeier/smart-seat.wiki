@@ -1,10 +1,7 @@
 <p align="center">
-  <img width="200" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png">
+  <img width="150" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png">
 </p>
-<center>
-![logo](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png)
-</center>  
-
+  
 ### Welcome to the SmartSeat Wiki!  
 
 In this Wiki you will find all information about the project 'SmartSeat'.  
