@@ -6,5 +6,6 @@ The first BOM (electrical components) looked like this:
 No. | Quantity | Name | Description | Distributor | Pricing | Image
 --- | -------- | ---- | ----------- | ----------- | ------- | -----
 1   | 1 | M5Stack BASIC Controller | ESP32 Development Device | [M5Stack.com](https://m5stack.com/collections/m5-core/products/basic-core-iot-development-kit) | 27,95$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/m5stack.jpg)
-2   | 2 | M5STACK DC-MOTOR Module  | 4 Channels DC Encoder Motor driver module | [M5Stack.com](https://m5stack.com/collections/m5-module/products/lego-module) | 11,39$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/motor_module.jpg)
-  
+2   | 2 | M5Stack DC-MOTOR Module  | 4 Channels DC Encoder Motor driver module | [M5Stack.com](https://m5stack.com/collections/m5-module/products/lego-module) | 11,39$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/motor_module.jpg)
+3   | 1 | M5Stack Mini RFID Unit (MFRC522)  | RFID-Transponder Reader/Writer | [M5Stack.com](https://m5stack.com/collections/m5-unit/products/rfid-sensor-unit) | 9,95$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/rfid.jpg)
+ 
