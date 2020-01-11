@@ -22,6 +22,6 @@ The device for manually operating the seat should be the M5Stack itself with its
 Because the device must not interfere with daily use, it had to be arranged in a retractable position.  
 The first sketches on this problem looked like this:
 
-![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/master/docs/images/idea/idea_armrest_01.jpg)  
-![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/master/docs/images/idea/idea_armrest_02.jpg)  
-![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/master/docs/images/idea/idea_armrest_03.jpg)  
+![armrest_01](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_armrest_01.jpg)  
+![armrest_02](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_armrest_02.jpg)  
+![armrest_03](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_armrest_03.jpg)  
