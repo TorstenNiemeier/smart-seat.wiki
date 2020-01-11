@@ -11,7 +11,7 @@ The drawings were never intended to be carried out to a professional workshop.
 Therefore all drawings are still marked as provisional.
 
 A 3D model of the overall system can be found [here](https://github.com/IoT-Lab-Minden/smart-seat/tree/master/docs/images/prototype/mechanics/models).  
-The file format here is [STEP](https://de.wikipedia.org/wiki/Standard_for_the_exchange_of_product_model_data) AP 214.  
+The file format here is [STEP](https://en.wikipedia.org/wiki/ISO_10303) AP 214.  
 
 The stereolithography files of the 3D-printed parts are [here](https://github.com/IoT-Lab-Minden/smart-seat/tree/master/docs/images/prototype/mechanics/stl-files).  
-PLA was used for the prototype.
+PLA was used for the prototype. The part were printed on a Ultimaker 2.
