@@ -24,6 +24,8 @@ As the project progressed, the hardware requirements changed several times.
 * instead of the RFID cards, RFID key fobs were procured
 * because of the high price, the motors were purchased through amazon
 * during assembly it turned out that the selected motor was too weak for 3 of the 6 functions
+* it turned out to be necessary to use capacitors to shield the analog inputs against interference
+
 
 The final BOM (electrical components):  
 
