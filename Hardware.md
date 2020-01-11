@@ -37,4 +37,9 @@ No. | Quantity | Name | Description | Distributor | Pricing | Image
 7   | 3 | 6V DC Mini-Gearmotor 30 RPM |  | [amazon](https://www.amazon.de/gp/product/B07SRYW542/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) | 6,83€ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/motor.jpg)
 8   | 3 | 6V DC Mini-Gearmotor 10 RPM |  | [amazon](https://www.amazon.de/gp/product/B072FNYYP9/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) | 9,69€ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/motor2.jpg)
 9   | 1 | Universal PlugIn Power Supply 18W/24W  | 3V/4,5V/5V/6V/7,5V/9V/12V | [amazon](https://www.amazon.de/Universal-Switching-Selectable-Household-Electronics/dp/B07DB9K2C2/ref=sr_1_3_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=netzteil+6v&qid=1572220460&sr=8-3-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFHSUNNTzNaMkxBMDkmZW5jcnlwdGVkSWQ9QTAyMzIxOTIzTzNXUVZTSlhORVQzJmVuY3J5cHRlZEFkSWQ9QTA1OTIyNTNBTTdZSjkyV0NFMzQmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl) | 16,59$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/power_supply.jpg)  
-10  | 1 | M5GO | ESP32 Development Device | [M5Stack](https://m5stack.com/collections/m5-module/products/bus-module) | 3,95$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/busmodul.jpg)
+10  | 1 | M5Stack Bus Module | | [M5Stack](https://m5stack.com/collections/m5-module/products/bus-module) | 3,95$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/busmodul.jpg)
+11  | 6 | Ceramic Capacitor 100nF | | [amazon](https://www.amazon.de/Generic-St%C3%BCck-100nF-0-1uF-Keramikkondensator/dp/B01LWWKAIB/ref=sr_1_10?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=ceramic+capacitor+100nf&qid=1578764854&s=industrial&sr=1-10) | 0,03€ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/capacitor.jpg)
+
+Not listed:
+* several meters cable 0,14 mm²
+* several dupont plugs 
