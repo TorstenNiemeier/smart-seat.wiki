@@ -15,8 +15,6 @@
 * [Environment and Toolchain](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Environment-and-Toolchain)
 * [Code](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Doxygen](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Doxygen)
-    * [Test2](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
-    * [test3](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
 * [Operation Manual](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Operation-Manual)
 * [Used Sources](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Used-Sources)
 * [Acknowledgments](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Acknowledgments)
