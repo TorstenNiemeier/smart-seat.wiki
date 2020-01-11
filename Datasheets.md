@@ -17,7 +17,7 @@ The following picture shows the pin assignment and GPIO usage of the M5Stach's M
 
 #### Gear Motors:
 Find the detailed datasheet of the gear motors [here](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/pololu-micro-metal-gearmotors-rev-4-2.pdf).  
-The uses types are LP 6V with gear ratios 297.92:1 and 986.41:1.  
+The used types are LP 6V with gear ratios 297.92:1 and 986.41:1.  
   
 #### L298N Motor Driver:
 Click [here](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/L298N Motor Driver) for the data sheet and operating instructions of the motor drivers.
