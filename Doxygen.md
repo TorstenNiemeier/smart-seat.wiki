@@ -1,4 +1,4 @@
-### Doxygen
+### Doxygen Code Documentation
 
 The documentation of the source code was automated with [Doxygen](http://www.doxygen.nl/), the standard tool for generating documentation from annotated C++ sources.  
 
