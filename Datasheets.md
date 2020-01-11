@@ -1,7 +1,16 @@
 ### Datasheets
 
-#### M5Stack:  
-M-Bus:
+#### M5GO:  
+The online documentation of the M5GO IOT Starter Kit can be found [here](https://docs.m5stack.com/#/en/core/m5go).  
+
+#### Bus Module:  
+The online description of the used Bus Module is [here](https://https://docs.m5stack.com/#/en/module/bus).
+
+#### RFID Unit:  
+The online documentation of the RFID Unit can be found [here](https://docs.m5stack.com/#/en/unit/rfid).
+
+#### M-Bus:  
+The following picture shows the pin assignment and GPIO usage of the M5Stach's M-Bus.   
 <p align="center">
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/M5Stack-M-Bus.jpg">
 </p>
