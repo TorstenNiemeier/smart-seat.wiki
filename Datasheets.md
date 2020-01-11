@@ -10,7 +10,7 @@ The online description of the used Bus Module is [here](https://docs.m5stack.com
 The online documentation of the RFID Unit can be found [here](https://docs.m5stack.com/#/en/unit/rfid).
 
 #### M-Bus:  
-The following picture shows the pin assignment and GPIO usage of the M5Stach's M-Bus.   
+The following picture shows the pin assignment and GPIO usage of the M5Stack's M-Bus.   
 <p align="center">
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/M5Stack-M-Bus.jpg">
 </p>
