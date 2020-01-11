@@ -1,4 +1,6 @@
-<center>![logo](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png)</center>  
+<center>
+![logo](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png)
+</center>  
 
 ### Welcome to the SmartSeat Wiki!  
 
