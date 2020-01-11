@@ -13,5 +13,13 @@ No. | Quantity | Name | Description | Distributor | Pricing | Image
 5   | 3 | M5Stack 1 to 3 HUB Unit  |  | [M5Stack.com](https://m5stack.com/collections/m5-unit/products/mini-hub-module) | 1,59$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/hub.jpg)
 6   | 1 | M5STACK 13.56MHz RFID Card F08 Chip （5pcs） | | [M5Stack.com](https://m5stack.com/collections/m5-accessory/products/13-56mhz-rfid-card-f08-chip-5pcs) | 2,00$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/card.jpg)
 7   | 6 | 6V DC Mini-Gearmotor 30 RPM |  | [Pololu](https://www.pololu.com/product/4790) | 15.95$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/motor.jpg)
-8   | 1 | Universal PlugIn Power Supply 18W/24W  | 3V/4,5V/5V/6V/7,5V/9V/12V | [amazon](https://www.amazon.de/Universal-Switching-Selectable-Household-Electronics/dp/B07DB9K2C2/ref=sr_1_3_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=netzteil+6v&qid=1572220460&sr=8-3-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFHSUNNTzNaMkxBMDkmZW5jcnlwdGVkSWQ9QTAyMzIxOTIzTzNXUVZTSlhORVQzJmVuY3J5cHRlZEFkSWQ9QTA1OTIyNTNBTTdZSjkyV0NFMzQmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl) | 16,59$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/power_supply.jpg)
- 
+8   | 1 | Universal PlugIn Power Supply 18W/24W  | 3V/4,5V/5V/6V/7,5V/9V/12V | [amazon](https://www.amazon.de/Universal-Switching-Selectable-Household-Electronics/dp/B07DB9K2C2/ref=sr_1_3_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=netzteil+6v&qid=1572220460&sr=8-3-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFHSUNNTzNaMkxBMDkmZW5jcnlwdGVkSWQ9QTAyMzIxOTIzTzNXUVZTSlhORVQzJmVuY3J5cHRlZEFkSWQ9QTA1OTIyNTNBTTdZSjkyV0NFMzQmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl) | 16,59$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/power_supply.jpg)  
+
+As the project progressed, the hardware requirements changed several times.
+* the development platform was provided, it was an M5GO
+* the delivery time for the motor modules was 2 months, so it was decided to use L298n motor drivers instead
+* the angle units were too large to fit the prototype and were therefore replaced by normal potentiometers
+* without the angular units, the hubs were no longer necessary
+* instead of the RFID cards, RFID key fobs were procured
+* because of the high price, the motors were purchased through amazon
+* during assembly it turned out that the selected motor was too weak for 3 of the 6 functions
