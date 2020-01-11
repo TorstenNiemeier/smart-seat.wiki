@@ -33,3 +33,6 @@ Here is a categorized list:
   * RFID: [Retian](https://arduino-projekte.webnode.at/meine-projekte/zugangskontrolle-mit-rfid/)
   * Analog Read: [YouTube (StartHardware)](https://www.youtube.com/watch?v=9lrqeswfIQs)
   * M5Stack Analog Read: [ESPRESSIF](https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/adc.html)
+
+* Images:
+  * several pictures: [pixabay](https://pixabay.com/photos/thanks-word-letters-scrabble-1804597/)
