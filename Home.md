@@ -1,3 +1,5 @@
+![logo](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png)  
+
 ### Welcome to the SmartSeat Wiki!  
 
 In this Wiki you will find all information about the project 'SmartSeat'.  
