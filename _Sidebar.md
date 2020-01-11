@@ -16,3 +16,4 @@
     * [Test2](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
     * [test3](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
 * [Used Sources](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Used-Sources)
+* [Acknowledgments](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Acknowledgments)
