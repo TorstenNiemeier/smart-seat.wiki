@@ -4,7 +4,7 @@
 The online documentation of the M5GO IOT Starter Kit can be found [here](https://docs.m5stack.com/#/en/core/m5go).  
 
 #### Bus Module:  
-The online description of the used Bus Module is [here](https://https://docs.m5stack.com/#/en/module/bus).
+The online description of the used Bus Module is [here](https://docs.m5stack.com/#/en/module/bus).
 
 #### RFID Unit:  
 The online documentation of the RFID Unit can be found [here](https://docs.m5stack.com/#/en/unit/rfid).
