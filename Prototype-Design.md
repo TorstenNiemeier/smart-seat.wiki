@@ -24,3 +24,13 @@ The other 4 motors for adjusting the seat height, the seat angle, the backrest d
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/design/bottom_view_02.jpg">
 </p>
 
+The control unit is designed to be foldable, as already provided in the first sketches.  
+The channel on the left of the M5Stack is for wiring.  
+
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/design/m5stack_01.jpg">
+</p>
+
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/design/m5stack_02.jpg">
+</p>
