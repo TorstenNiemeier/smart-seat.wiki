@@ -10,6 +10,7 @@
 * [Prototype](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Design](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype-Design)
   * [Mechanics](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype-Mechanics)
+  * [Wiring](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype-Wiring)
 * [Environment and Toolchain](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Environment-and-Toolchain)
 * [Code](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Doxygen](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Doxygen)
