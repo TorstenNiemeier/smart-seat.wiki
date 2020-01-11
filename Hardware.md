@@ -43,5 +43,5 @@ No. | Quantity | Name | Description | Distributor | Pricing | Image
 11  | 6 | Ceramic Capacitor 100nF | | [amazon](https://www.amazon.de/Generic-St%C3%BCck-100nF-0-1uF-Keramikkondensator/dp/B01LWWKAIB/ref=sr_1_10?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=ceramic+capacitor+100nf&qid=1578764854&s=industrial&sr=1-10) | 0,03€ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/capacitor.jpg)
 
 Not listed:
-* several meters cable 0,14 mm²
+* several meters of cable 0,14 mm²
 * several dupont plugs 
