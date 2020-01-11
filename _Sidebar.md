@@ -5,6 +5,7 @@
   * [Functional Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Functional-Requirements)
   * [Non-Functional Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Nonfunctional-Requirements)
 * [Hardware](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Hardware)
+* [Mockups](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mockups)
 * [RFID Specifications](https://github.com/IoT-Lab-Minden/smart-seat/wiki/RFID-Specifications)
 * [Prototype](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Mechanics](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mechanics_01)
