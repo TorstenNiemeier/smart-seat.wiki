@@ -25,7 +25,8 @@ As the project progressed, the hardware requirements changed several times.
 * because of the high price, the motors were purchased through amazon
 * during assembly it turned out that the selected motor was too weak for 3 of the 6 functions
 
-The final BOM (electrical components):
+The final BOM (electrical components):  
+
 No. | Quantity | Name | Description | Distributor | Pricing | Image
 --- | -------- | ---- | ----------- | ----------- | ------- | -----
 1   | 1 | M5GO | ESP32 Development Device | [Conrad](https://www.conrad.de/de/p/makerfactory-m5stack-m5go-iot-starter-kit-1888213.html) | 114,99$ | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/boms/images/m5go.jpg)
