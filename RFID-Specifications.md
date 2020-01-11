@@ -15,7 +15,7 @@ The blocks 8, 12, 16, 20, 24, 28, 32, 36, 40 and 44 are used to store names of '
 Here in this example block 8 with the function 'seat_height'.  
 The next block, here number 9, is used to save a percentage that corresponds to the percentage target of the function.  
 In this case, the setting is 53.7%.  
-In this way, an RFID tag can store the data of 12 functions.  
+In this way, an RFID tag can store the data of 10 functions.  
 Since the prototype, the first stage of expansion, only has 6 functions, that should be enough at first.
 
 
