@@ -1,7 +1,7 @@
 * [Home](https://github.com/IoT-Lab-Minden/smart-seat/wiki)
 * [Idea](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
 * [Prototype](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
-  * [Mechanics_01](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mechanics_01)
+  * [Mechanics](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mechanics_01)
 * [Code](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Doxygen](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Doxygen)
     * [Test2](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
