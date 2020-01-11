@@ -12,7 +12,7 @@ Here is a categorized list:
   * Environment + Toolchain: [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/get-started-legacy/windows-setup.html)
   * Images: [IrfanView](https://www.irfanview.de/)
   * Images: [paint.net](https://www.getpaint.net/)
-  * Images: [PDFCreator](https://www.pdfforge.org/de/pdfcreator)
+  * Images + PDFs: [PDFCreator](https://www.pdfforge.org/de/pdfcreator)
   * Image Arrays: [ImageToCode](https://github.com/dsiberia9s/ImageToCode)
 * CAD-Models:
   * Chair: [GrabCad by Martin Hajsinger](https://grabcad.com/library/gaming-chair-1) Thanks for this great model!  
