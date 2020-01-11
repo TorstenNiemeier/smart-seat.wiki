@@ -6,3 +6,7 @@ I have to thank some people who have supported me in realizing the project:
 * Christian Asche, my neighbor, who did the painting of the multiplex base plate and the oak base of the chair
 * Luis Deutsch, my fellow student, for tips on implementation
 
+<p align="center">
+  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/miscellaneous/thanks.jpg">
+</p>
+
