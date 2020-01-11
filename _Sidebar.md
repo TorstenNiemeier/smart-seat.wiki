@@ -1,5 +1,5 @@
 * [Home](https://github.com/IoT-Lab-Minden/smart-seat/wiki)
   * [Idea](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
-  * [Test1](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
+  * [Doxygen](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Doxygen)
     * [Test2](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
     * [test3](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
