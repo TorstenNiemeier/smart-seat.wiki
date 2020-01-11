@@ -9,8 +9,8 @@ For technical drawings, the quality of the data is relatively poor, e.g. the dra
 The reason for this is that these parts were made in the draftsman's private workshop, who knew roughly what quality he had to have.
 The drawings were never intended to be carried out to a professional workshop.
 Therefore all drawings are still marked as provisional.  
-I will deliver higher quality parts drawings in the near future.  
-I will also provide assembly drawings that are still completely missing.  
+Higher quality parts drawings will be delivered in the near future.  
+Also assembly drawings that are still completely missing will be provided.  
 
 A 3D model of the overall system can be found [here](https://github.com/IoT-Lab-Minden/smart-seat/tree/master/docs/images/prototype/mechanics/models).  
 The file format here is [STEP](https://en.wikipedia.org/wiki/ISO_10303) AP 214.  
