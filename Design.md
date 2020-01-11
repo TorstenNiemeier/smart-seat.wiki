@@ -2,7 +2,7 @@
 
 The prototype was designed with SolidWorks.  
 
-The whole device stands on a base plate, with an armrest in the original size on the right side, the motor drivers in the middle and the 1:4 scaled chair on the right side.
+The whole device stands on a base plate, with an armrest in the original size on the right side, the motor drivers in the middle and the 1:4 scaled chair on the left side.
 
 <p align="center">
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/design/overall_view.jpg">
