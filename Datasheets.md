@@ -20,4 +20,5 @@ Find the detailed datasheet of the gear motors [here](https://github.com/IoT-Lab
 The used types are LP 6V with gear ratios 297.92:1 and 986.41:1.  
   
 #### L298N Motor Driver:
-Click [here](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/L298N-Motor-Driver.pdf) for the data sheet and operating instructions of the motor drivers.
+Click [here](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/datasheets/L298N-Motor-Driver.pdf) for the datasheet and operating instructions of the motor drivers.  
+
