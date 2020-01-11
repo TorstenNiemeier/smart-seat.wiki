@@ -7,6 +7,6 @@ I have to thank some people who have supported me in realizing the project:
 * Luis Deutsch, my fellow student, for tips on implementation
 
 <p align="center">
-  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/miscellaneous/thanks.jpg">
+  <img width="400" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/miscellaneous/thanks.jpg">
 </p>
 
