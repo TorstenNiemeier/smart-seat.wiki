@@ -6,5 +6,6 @@ The project was developed as part of the course 'Embedded Software' at the FH Bi
 The project team consisted of:  
  Torsten Niemeier    
  E-mail: tniemeier1@fh-bielefeld.de  
+ GitHub: [TorstenNiemeier](https://github.com/TorstenNiemeier)  
 
 Do not hesitate to send me an email if you have any questions about the project.
