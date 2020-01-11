@@ -1,8 +1,8 @@
 <p align="center">
   <img width="150" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/readme/SmartSeat_logo.png">
-  ### Welcome to the SmartSeat Wiki!  
 </p>
   
+### Welcome to the SmartSeat-Wiki!  
 
 In this Wiki you will find all information about the project 'SmartSeat'.  
 The project was developed as part of the course 'Embedded Software' at the FH Bielefeld in the winter semester 2019/2020.  
