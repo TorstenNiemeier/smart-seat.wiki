@@ -4,7 +4,17 @@ A lot of sources were used in the preparation of this project.
 
 Here is a categorized list:  
 
-* CAD:
+* Software:
+  * CAD: [SolidWorks](https://www.solidworks.com/de)
+  * Diagrams: [Umlet](https://www.umlet.com/)
+  * Code Prototyping: [Arduino-IDE](https://www.arduino.cc/en/main/software)
+  * Presentations: [Powerpoint](https://products.office.com/de-de/powerpoint)
+  * Environment + Toolchain: [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/get-started-legacy/windows-setup.html)
+  * Images: [IrfanView](https://www.irfanview.de/)
+  * Images: [paint.net](https://www.getpaint.net/)
+  * Images: [PDFCreator](https://www.pdfforge.org/de/pdfcreator)
+  * Image Arrays: [ImageToCode](https://github.com/dsiberia9s/ImageToCode)
+* CAD-Models:
   * Chair: [GrabCad by Martin Hajsinger](https://grabcad.com/library/gaming-chair-1) Thanks for this great model!  
   * DC-Motors: [Pololu](https://www.pololu.com/product/1595/resources)
   * Potentiometer: [GrabCad by Xgentec Jason](https://grabcad.com/library/potentiometer-trimmer-pot-5-4mm-blue-cad-model-1)
