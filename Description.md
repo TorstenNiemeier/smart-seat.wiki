@@ -1,4 +1,3 @@
-
 ### Description  
 
 In the 'SmartSeat' project, an office chair is being developed that can automatically adapt to the preferred seating positions of its users.  
