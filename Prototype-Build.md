@@ -40,3 +40,20 @@ Assembling and testing simultaneously:
 <p align="center">
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/assembling_02.jpg">
 </p>
+
+And finally...:
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/final_01.jpg">
+</p>
+
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/final_02.jpg">
+</p>
+
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/final_03.jpg">
+</p>
+
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/final_04.jpg">
+</p>
