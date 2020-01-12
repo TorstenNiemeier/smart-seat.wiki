@@ -43,7 +43,7 @@ A simple symbol was chosen to indicate the RFID status, which can be easily draw
 The final result shows the following picture:
 
 <p align="center">
-  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/rfid_sign.jpg">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/rfid_sign.jpg">
 </p>
 
 The symbol appears as soon as a card is recognized by the RFID sensor and remains visible as long as the card is in range.  
@@ -54,7 +54,7 @@ The color of the symbol represents what type of card it is.
 
 
 <p align="center">
-  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/percentage.jpg">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/percentage.jpg">
 </p>
 
 
