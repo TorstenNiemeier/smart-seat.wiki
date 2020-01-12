@@ -52,9 +52,11 @@ The color of the symbol represents what type of card it is.
 * A red symbol stands for an unknown, differently used card.  
 * A blue symbol indicates a card that is empty regarding the SmartSeat data.
 
+In order to represent the current value to the user when manually adjusting the seating position, a simple text output was selected at the top right of the display:  
 
 <p align="center">
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/percentage.jpg">
 </p>
 
+To set up the system, a textual output of the voltage value on the potentiometer is also required, but this output is commented out in the final code. However, it can be reactivated relatively easily for service or maintenance purposes.  
 
