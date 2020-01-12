@@ -7,7 +7,7 @@ Because the image array of the status images used required a lot of memory, a se
 This table was entered for use within the toolchain configuration.
 
 <p align="center">
-  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/environment/menuconfig.jpg">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/environment/menuconfig.jpg">
 </p>  
 
 
