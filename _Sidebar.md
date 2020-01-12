@@ -5,7 +5,7 @@
     * [Description](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Description)
     * [Objectives](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Objectives)
       * [Motivation](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Motivation)
-      * [Scope of Application](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Scope of Application)
+      * [Scope of Application](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Scope-of-Application)
   * [Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Requirements)
     * [Use Cases](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Use-Cases)
     * [Functional Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Functional-Requirements)
