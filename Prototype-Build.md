@@ -23,7 +23,7 @@ Some parts:
 
 Cabling through the standpipe:
 <p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/wiring_04.jpg">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/prototype/construction/resized/wiring_04.JPG">
 </p>
 
 Wiring under the seat cushion:
