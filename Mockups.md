@@ -25,4 +25,18 @@ backrest angle    | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master
 backrest height   | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_height.jpg)
 armrest height    | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_armrest_height.jpg)
 
+The rectangles at the bottom of the images are the button indicators.  
+They are located directly above the buttons of the M5Stack and represent the function that this switch has in the respective status.  
+The left switch, that is 'Button A' of the M5Stack, is always used to get to the next status.  
+In the adjustment modes, the other two switches each serve to move the seat element in one direction.  
+The arrows in the image and the color of the button indicator show the direction in which the movement will take place.
+In the waiting status, a recognized RFID card can be deleted with the right switch in order to remove unwanted data.  
+
+#### What does the user want to know?
+Information that the user may want to have during operation is:
+* Has my RFID tag been recognized?
+* In which (percentage) position is the current seating element at the moment?  
+
+For this reason, the SmartSeat should display this information in every state.
+
 
