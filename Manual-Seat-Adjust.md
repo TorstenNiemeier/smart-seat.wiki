@@ -9,4 +9,6 @@ For example, the following display would be correct for adjusting the seat heigh
 
 The colors green and red on the image shown correspond to the color markings above the buttons.  
 In this case, pressing the right button (green) would cause the seat to be raised.  
+The percentage shown on the top right of the picture shows how far the seat has already been extended.  
+Pressing the green button results in higher percentages and usually in a movement in 'raise' direction.
 
