@@ -9,4 +9,5 @@ In the first stage of expansion, the 'SmartSeat' should be able to make the foll
 * backrest angle
 * backrest height
 * armrest height
+
 As part of the project, only a scaled prototype of the chair will be built, which can demonstrate the functionalities.
