@@ -1,6 +1,6 @@
 ### General Conditions
 
-* The ESP32 device M5Stack is to be used as the development system.
+* The ESP32 device [M5Stack](https://m5stack.com/) is to be used as the development system.
 * The ESP-IDF is to be used as a framework for software development on the M5Stack.
 
 
