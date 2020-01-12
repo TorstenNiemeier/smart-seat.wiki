@@ -30,4 +30,4 @@ The reason for this was that in the real prototype the connections were made wit
 </p>
 
 The diagrams were (somewhat unprofessionally) made with PowerPoint because fritzing had too many restrictions.  
-If someone is interested in the PowerPoint data, it can be found here.
+If someone is interested in the PowerPoint data, it can be found [here](https://github.com/IoT-Lab-Minden/smart-seat/tree/master/docs/wiring).
