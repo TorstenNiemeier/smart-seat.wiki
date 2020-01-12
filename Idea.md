@@ -13,7 +13,9 @@ In the first stage of expansion the chair should be able to adjust:
 * the height of the backrest
 * the height of the armrests 
   
-![adjustable_elements](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_adjustable_elements.jpg)  
+<p align="center">
+  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/idea/idea_adjustable_elements.jpg">
+</p>
 
 The user of the chair should be recognized by a RFID sensor.  
 The user's personal [PICC](https://en.wikipedia.org/wiki/Proximity_card) (Proximity Integrated Circuit Card) should also contain the user's preferred seat adjustment data.  
