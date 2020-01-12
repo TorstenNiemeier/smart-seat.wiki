@@ -19,6 +19,5 @@
   * [Getting Started](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Manual-Getting-Started)
   * [Adjust the Seat](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Manual-Seat-Adjust)
   * [Save Adjustment Data](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Manual-Save-Data)
-  * [Clear Data from Card](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Manual-Clear-Data)
 * [Used Sources](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Used-Sources)
 * [Acknowledgments](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Acknowledgments)
