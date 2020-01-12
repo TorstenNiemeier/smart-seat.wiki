@@ -37,6 +37,24 @@ Information that the user may want to have during operation is:
 * Has my RFID tag been recognized?
 * In which (percentage) position is the current seating element at the moment?  
 
-For this reason, the SmartSeat should display this information in every state.
+For this reason, the SmartSeat should display this information in every state.  
+
+A simple symbol was chosen to indicate the RFID status, which can be easily drawn on the LCD display.  
+The final result shows the following picture:
+
+<p align="center">
+  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/rfid_sign.jpg">
+</p>
+
+The symbol appears as soon as a card is recognized by the RFID sensor and remains visible as long as the card is in range.  
+The color of the symbol represents what type of card it is.  
+* A green symbol stands for a recognized SmartSeat card.  
+* A red symbol stands for an unknown, differently used card.  
+* A blue symbol indicates a card that is empty regarding the SmartSeat data.
+
+
+<p align="center">
+  <img width="120" src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/percentage.jpg">
+</p>
 
 
