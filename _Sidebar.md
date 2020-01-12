@@ -1,7 +1,7 @@
 * [Home](https://github.com/IoT-Lab-Minden/smart-seat/wiki)
 * [Idea](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
 * [Design Specification](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Design-Specification)
-  * [Introduction](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Introduction)
+  * [Introduction]
     * [Description](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Description)
     * [Objectives](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Objectives)
       * [Motivation](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Motivation)
