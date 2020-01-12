@@ -1,6 +1,8 @@
 * [Home](https://github.com/IoT-Lab-Minden/smart-seat/wiki)
 * [Idea](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Idea)
 * [Design Specification](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Design-Specification)
+  * [Introduction](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Introduction)
+  * * [Description](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Description)
   * [Use Cases](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Use-Cases)
   * [Functional Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Functional-Requirements)
   * [Non-Functional Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Nonfunctional-Requirements)
