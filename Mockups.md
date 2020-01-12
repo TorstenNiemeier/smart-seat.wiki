@@ -15,27 +15,13 @@ The Smartseat has 7 operational states:
 
 It was decided to display these seven states by means of corresponding pictures on the display, so that the user can easily recognize the state of the SmartSeat.
 
-<p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_rfident.jpg">
-</p>
-
-<p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_seat_angle.jpg">
-</p>
-
-<p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_distance.jpg">
-</p>
-
-<p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_angle.jpg">
-</p>
-
-<p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_height.jpg">
-</p>
-
-<p align="center">
-  <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_armrest_height.jpg">
-</p>
+State             | Image 
+----------------- | --------
+wait              | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_rfident.jpg)
+seat height       | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_seat_height.jpg)
+seat angle        | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_seat_angle.jpg)
+backrest distance | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_distance.jpg)
+backrest angle    | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_angle.jpg)
+backrest height   | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_height.jpg)
+armrest height    | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_armrest_height.jpg)
 
