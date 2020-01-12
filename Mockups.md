@@ -18,7 +18,7 @@ It was decided to display these seven states by means of corresponding pictures 
 State             | Image 
 ----------------- | --------
 #### wait              | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_rfident.jpg)
-#### seat height       | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_seat_height.jpg)
+seat height       | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_seat_height.jpg)
 #### seat angle        | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_seat_angle.jpg)
 #### backrest distance | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_distance.jpg)
 #### backrest angle    | ![](https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/images/mockup/image_backrest_angle.jpg)
