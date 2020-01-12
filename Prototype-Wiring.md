@@ -5,6 +5,18 @@ Because the wiring was relatively complex, the plan is divided into three separa
 
 The assignment of engine to operation is:
 
+Motor | Operation/Function
+--- | --------
+Motor 01   | adjusting the armrest height
+Motor 02   | adjusting the backrest distance
+Motor 03   | adjusting the seat angle
+Motor 04   | adjusting the backrest angle
+Motor 05   | adjusting the backrest height
+Motor 06   | adjusting the seat height
+
+Some of the cable colors are different from the cables actually used in the prototype.  
+The reason for this was that in the real prototype the connections were made with plugs and for various reasons the pin assignment had to be changed several times.  
+
 <p align="center">
   <img src="https://github.com/IoT-Lab-Minden/smart-seat/blob/master/docs/wiring/Wiring_01_02.jpg">
 </p>
