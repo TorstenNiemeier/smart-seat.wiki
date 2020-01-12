@@ -11,7 +11,7 @@
     * [Non-Functional Requirements](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Nonfunctional-Requirements)
     * [General Conditions](https://github.com/IoT-Lab-Minden/smart-seat/wiki/General-Conditions)
   * [System Overview](https://github.com/IoT-Lab-Minden/smart-seat/wiki/System-Overview)
-    * [Software Components](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Software-Components)
+    * [Components Diagram](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Components-Diagram)
     * [Block Definition Diagram](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Block-Definition-Diagram)
     * [Hardware](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Hardware)
 * [Hardware](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Hardware)
