@@ -8,8 +8,9 @@ Other points were the constant search for enough GPIOs, too much noise when read
   
 All of these things took up a lot of time, so the documentation has unfortunately not become as extensive as wanted.  
 The unit testing, which was actually scheduled, had to be dropped entirely.
+Some of the requirements could also not be met, for example the prototype is easily able to destroy itself, which should actually be excluded. If not mechanical, then at least by self-test.  
 
-Nonetheless, i hope someone likes the project or can find a solution or an idea here.  
+Nevertheless, i hope someone likes the project or can find a solution or an idea here.  
 
 Have fun!
 
