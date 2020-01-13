@@ -4,7 +4,7 @@ Designing and building the prototype was much more difficult than expected at th
 There were many reasons for this, but the small scale of the prototype caused the most problems.  
 
 At this point, only a few impressions of the construction phase should be given.
-For a few more photos, also in better quality, you can look here.
+For a few more photos, also in better quality, you can look [here](https://github.com/IoT-Lab-Minden/smart-seat/tree/master/docs/images/prototype/construction/originals).
 
 The base plate with motor-drivers:  
 <p align="center">
