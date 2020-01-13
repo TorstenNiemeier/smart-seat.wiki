@@ -30,6 +30,7 @@
 * [Environment and Toolchain](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Environment-and-Toolchain)
 * [Code](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Code)
   * [Doxygen](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Doxygen)
+  * [CODACY](https://github.com/IoT-Lab-Minden/smart-seat/wiki/CODACY)
 * [User Manual](https://github.com/IoT-Lab-Minden/smart-seat/wiki/User-Manual)
   * [Getting Started](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Manual-Getting-Started)
   * [Adjust the Seat](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Manual-Seat-Adjust)
