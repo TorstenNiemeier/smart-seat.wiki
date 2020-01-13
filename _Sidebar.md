@@ -16,6 +16,7 @@
     * [RFID Specifications](https://github.com/IoT-Lab-Minden/smart-seat/wiki/RFID-Specifications)
     * [Hardware](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Hardware)
       * [Datasheets](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Datasheets)
+    * [Activities](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Activities)
 * [Mockups](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mockups)
 * [Prototype](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Design](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype-Design)
