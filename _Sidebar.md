@@ -18,6 +18,7 @@
       * [Datasheets](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Datasheets)
     * [Activities](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Activities)
     * [States](https://github.com/IoT-Lab-Minden/smart-seat/wiki/States)
+    * [Classes](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Classes)
 * [Mockups](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mockups)
 * [Prototype](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
   * [Design](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype-Design)
