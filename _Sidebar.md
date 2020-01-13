@@ -15,7 +15,6 @@
     * [Block Definition Diagram](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Block-Definition-Diagram)
     * [Hardware](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Hardware)
       * [Datasheets](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Datasheets)
-* [Hardware](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Hardware)
 * [Mockups](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Mockups)
 * [RFID Specifications](https://github.com/IoT-Lab-Minden/smart-seat/wiki/RFID-Specifications)
 * [Prototype](https://github.com/IoT-Lab-Minden/smart-seat/wiki/Prototype)
